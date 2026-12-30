@@ -34,6 +34,6 @@
     "sass-loader": "^17.2.0",
     "style-loader": "^4.0.0",
     "webpack": "^5.114.4",
-    "webpack-cli": "^7.3.3"
+    "webpack-cli": "^8.0.0"
   }
 }
