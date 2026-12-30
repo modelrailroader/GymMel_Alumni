@@ -56,25 +56,25 @@ importers:
     devDependencies:
       css-loader:
         specifier: ^7.1.5
-        version: 7.1.5(webpack@5.114.1)
+        version: 7.1.5(webpack@5.114.4)
       mini-css-extract-plugin:
         specifier: ^2.10.2
-        version: 2.10.2(webpack@5.114.1)
+        version: 2.10.2(webpack@5.114.4)
       sass:
         specifier: ^2.3.0
         version: 2.3.0
       sass-loader:
         specifier: ^17.2.0
-        version: 17.2.0(sass@2.3.0)(webpack@5.114.1)
+        version: 17.2.0(sass@2.3.0)(webpack@5.114.4)
       style-loader:
         specifier: ^4.0.0
-        version: 4.0.0(webpack@5.114.1)
+        version: 4.0.0(webpack@5.114.4)
       webpack:
-        specifier: ^5.114.1
-        version: 5.114.1(postcss@8.5.26)(webpack-cli@7.3.3)
+        specifier: ^5.114.4
+        version: 5.114.4(postcss@8.5.26)(webpack-cli@7.3.3)
       webpack-cli:
         specifier: ^7.3.3
-        version: 7.3.3(webpack@5.114.1)
+        version: 7.3.3(webpack@5.114.4)
 
 packages:
 
@@ -927,8 +927,8 @@ packages:
     resolution: {integrity: sha512-OjcooOB+EABwfODAWGMN+SU8RLET9q1maeasrRq1gHprkMwRV0N6xwEOrZsHyZPuNFBaY6StBn9TZUIOgXPHig==}
     engines: {node: '>=10.13.0'}
 
-  webpack@5.114.1:
-    resolution: {integrity: sha512-4Qn2TjFK4qojchebykPuxbCMuivN1Ohzr7TtjfsnAsILgHoLBEhEXySI5TaHItJwJMpeyzXcMr889+tRVl5TSg==}
+  webpack@5.114.4:
+    resolution: {integrity: sha512-GxrIRtYblZdYnP29h0N/WMG10+2E4vqrsEJV60VPKFitXF4xfUlFF4I9KZviOe1YzNHrIME4Q2N8tIfcCAWw4g==}
     engines: {node: '>=10.13.0'}
     hasBin: true
     peerDependencies:
@@ -1239,7 +1239,7 @@ snapshots:
 
   crypto-js@4.2.0: {}
 
-  css-loader@7.1.5(webpack@5.114.1):
+  css-loader@7.1.5(webpack@5.114.4):
     dependencies:
       icss-utils: 5.1.0(postcss@8.5.26)
       postcss: 8.5.26
@@ -1250,7 +1250,7 @@ snapshots:
       postcss-value-parser: 4.2.0
       semver: 7.8.5
     optionalDependencies:
-      webpack: 5.114.1(postcss@8.5.26)(webpack-cli@7.3.3)
+      webpack: 5.114.4(postcss@8.5.26)(webpack-cli@7.3.3)
 
   datatables.net-buttons-dt@3.2.6:
     dependencies:
@@ -1491,18 +1491,18 @@ snapshots:
 
   mime-db@1.54.0: {}
 
-  mini-css-extract-plugin@2.10.2(webpack@5.114.1):
+  mini-css-extract-plugin@2.10.2(webpack@5.114.4):
     dependencies:
       schema-utils: 4.3.3
       tapable: 2.3.3
-      webpack: 5.114.1(postcss@8.5.26)(webpack-cli@7.3.3)
+      webpack: 5.114.4(postcss@8.5.26)(webpack-cli@7.3.3)
 
-  minimizer-webpack-plugin@5.16.2(postcss@8.5.26)(webpack@5.114.1):
+  minimizer-webpack-plugin@5.16.2(postcss@8.5.26)(webpack@5.114.4):
     dependencies:
       jest-worker: 27.5.1
-      schema-utils: 4.8.7(webpack@5.114.1)
+      schema-utils: 4.8.7(webpack@5.114.4)
       terser: 5.51.2
-      webpack: 5.114.1(postcss@8.5.26)(webpack-cli@7.3.3)
+      webpack: 5.114.4(postcss@8.5.26)(webpack-cli@7.3.3)
     optionalDependencies:
       postcss: 8.5.26
 
@@ -1606,10 +1606,10 @@ snapshots:
 
   safer-buffer@2.1.2: {}
 
-  sass-loader@17.2.0(sass@2.3.0)(webpack@5.114.1):
+  sass-loader@17.2.0(sass@2.3.0)(webpack@5.114.4):
     optionalDependencies:
       sass: 2.3.0
-      webpack: 5.114.1(postcss@8.5.26)(webpack-cli@7.3.3)
+      webpack: 5.114.4(postcss@8.5.26)(webpack-cli@7.3.3)
 
   sass@2.3.0:
     dependencies:
@@ -1628,14 +1628,14 @@ snapshots:
       ajv-formats: 2.1.1
       ajv-keywords: 5.1.0(ajv@8.20.0)
 
-  schema-utils@4.8.7(webpack@5.114.1):
+  schema-utils@4.8.7(webpack@5.114.4):
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.20.0
       ajv-formats: 3.0.1
       ajv-keywords: 5.1.0(ajv@8.20.0)
     optionalDependencies:
-      webpack: 5.114.1(postcss@8.5.26)(webpack-cli@7.3.3)
+      webpack: 5.114.4(postcss@8.5.26)(webpack-cli@7.3.3)
 
   semver@7.8.5: {}
 
@@ -1674,9 +1674,9 @@ snapshots:
     dependencies:
       safe-buffer: 5.1.2
 
-  style-loader@4.0.0(webpack@5.114.1):
+  style-loader@4.0.0(webpack@5.114.4):
     dependencies:
-      webpack: 5.114.1(postcss@8.5.26)(webpack-cli@7.3.3)
+      webpack: 5.114.4(postcss@8.5.26)(webpack-cli@7.3.3)
 
   supports-color@8.1.1:
     dependencies:
@@ -1719,14 +1719,14 @@ snapshots:
     dependencies:
       graceful-fs: 4.2.11
 
-  webpack-cli@7.3.3(webpack@5.114.1):
+  webpack-cli@7.3.3(webpack@5.114.4):
     dependencies:
       '@discoveryjs/json-ext': 1.1.0
       commander: 14.0.3
       envinfo: 7.21.0
       interpret: 3.1.1
       rechoir: 1.0.0
-      webpack: 5.114.1(postcss@8.5.26)(webpack-cli@7.3.3)
+      webpack: 5.114.4(postcss@8.5.26)(webpack-cli@7.3.3)
       webpack-merge: 6.0.1
 
   webpack-merge@6.0.1:
@@ -1737,7 +1737,7 @@ snapshots:
 
   webpack-sources@3.8.1: {}
 
-  webpack@5.114.1(postcss@8.5.26)(webpack-cli@7.3.3):
+  webpack@5.114.4(postcss@8.5.26)(webpack-cli@7.3.3):
     dependencies:
       '@types/estree': 1.0.9
       '@types/json-schema': 7.0.15
@@ -1750,13 +1750,13 @@ snapshots:
       events: 3.3.0
       graceful-fs: 4.2.11
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.16.2(postcss@8.5.26)(webpack@5.114.1)
-      schema-utils: 4.8.7(webpack@5.114.1)
+      minimizer-webpack-plugin: 5.16.2(postcss@8.5.26)(webpack@5.114.4)
+      schema-utils: 4.8.7(webpack@5.114.4)
       tapable: 2.3.6
       watchpack: 2.6.4
       webpack-sources: 3.8.1
     optionalDependencies:
-      webpack-cli: 7.3.3(webpack@5.114.1)
+      webpack-cli: 7.3.3(webpack@5.114.4)
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@napi-rs/image'
